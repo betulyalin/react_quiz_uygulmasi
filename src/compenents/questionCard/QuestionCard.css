@@ -1,0 +1,41 @@
+.questionCard{
+    width: 100%;
+    max-width: 350px;
+
+}
+.questionCard-title{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+
+}
+.questionCard button{
+    width: 48%;
+    height: 50px;
+    font-size: 17px;
+    margin: .3rem;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.questionCard button:hover{
+    background-color: black;
+    color: white;
+}
+.questionCard-timer{
+    width: 45px;
+    height: 45px;
+    font-size: 25px;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+
+}
